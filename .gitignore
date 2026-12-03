@@ -1,0 +1,16 @@
+target/
+*.class
+*.jar
+
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+*.log
+application-local.properties
+
+Thumbs.db
+desktop.ini
